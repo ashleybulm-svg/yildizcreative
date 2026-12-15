@@ -18,7 +18,7 @@ export function Hero() {
       <div className="absolute top-20 left-8 w-px h-48 bg-[#D4AF37]/30 pointer-events-none" aria-hidden="true" />
 
       <div className="max-w-7xl mx-auto px-6 md:px-10 w-full pt-32 pb-20">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-8 items-center">
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-16 sm:gap-8 items-center">
           {/* Left: Text */}
           <div className="flex flex-col">
             <motion.div
@@ -107,7 +107,7 @@ export function Hero() {
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ duration: 0.8, delay: 0.5 }}
-              className="flex gap-10 mt-14 pt-10 border-t border-[#643D70]/10"
+              className="flex flex-wrap gap-x-6 gap-y-4 lg:gap-10 mt-14 pt-10 border-t border-[#643D70]/10"
             >
               {[
                 { value: "5+", label: tx.stat1 },
@@ -136,7 +136,7 @@ export function Hero() {
             <div className="relative">
               <div
                 className="overflow-hidden bg-[#BCA9D0]/20"
-                style={{ width: "clamp(280px, 38vw, 460px)", aspectRatio: "4/5", borderRadius: "4px" }}
+                style={{ width: "clamp(260px, 38vw, 460px)", aspectRatio: "3/4", borderRadius: "4px" }}
               >
                 <ImageWithFallback
                   src="/hero-yesse.jpg"
